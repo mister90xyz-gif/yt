@@ -1,0 +1,31 @@
+appId: com.studiotube.desktop
+productName: StudioTube
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - server.ts
+  - server/**/*
+  - shared/**/*
+  - bin/**/*
+  - package.json
+asarUnpack:
+  - server.ts
+  - server/**/*
+  - shared/**/*
+  - bin/**/*
+mac:
+  category: public.app-category.video
+  target:
+    - dmg
+    - zip
+win:
+  target:
+    - nsis
+    - portable
+linux:
+  target:
+    - AppImage
+    - deb
+  category: AudioVideo

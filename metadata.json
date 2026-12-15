@@ -1,0 +1,6 @@
+{
+  "name": "StudioTube",
+  "description": "Desktop YouTube video downloader, metadata archiver, and split-view playlist management studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
