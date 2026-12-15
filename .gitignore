@@ -10,3 +10,4 @@ data/
 YouTube_Downloads/
 release/
 bin/
+src-tauri/target/

@@ -1007,6 +1007,7 @@ mod tests {
             .unwrap();
         let v2 = db
             .upsert_video(&VideoRecord {
+                id: String::new(),
                 youtube_id: "jNQXAC9IVRw".into(),
                 url: "https://www.youtube.com/watch?v=jNQXAC9IVRw".into(),
                 title: "Video Two".into(),
